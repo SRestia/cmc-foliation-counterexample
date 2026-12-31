@@ -16,7 +16,7 @@ Take vacuum initial data of constant mean curvature on a compact three-manifold.
 - *New here:* a way to close up asymptotically flat maximal vacuum data to a closed manifold without changing a prescribed compact part, and the one-sided sweeping argument for hypersurfaces of large negative mean curvature.
 - *Not covered:* the result is about special data on one topological type of Yamabe type $+1$. It does not address generic data or the Yamabe types $0$ and $-1$, for which Rendall's Conjecture 2 has a separate statement.
 
-[Paper (PDF)](paper/cmc-foliation-counterexample.pdf) · [Manuscript (Markdown, by section)](manuscript/) · [Verification record](verification/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25824022)
+[Zenodo (DOI 10.5281/zenodo.25824022)](https://doi.org/10.5281/zenodo.25824022) · [Paper (PDF)](paper/cmc-foliation-counterexample.pdf) · [Manuscript (Markdown, by section)](manuscript/) · [Verification record](verification/README.md)
 
 ## Outline
 
@@ -40,7 +40,7 @@ Reviews by AI models do not replace peer review. Independent checking is welcome
 
 ## How to cite
 
-Shuo Zhang, *A smooth counterexample to the constant mean curvature foliation conjecture*, preprint, version 1.0, 31 December 2026. Zenodo. <https://doi.org/10.5281/zenodo.25824022>
+Shuo Zhang, *A smooth counterexample to the constant mean curvature foliation conjecture*, preprint, version 1.0, Zenodo, 2026. [doi:10.5281/zenodo.25824022](https://doi.org/10.5281/zenodo.25824022) (all versions: [doi:10.5281/zenodo.25824021](https://doi.org/10.5281/zenodo.25824021))
 
 ## Building the PDF
 
