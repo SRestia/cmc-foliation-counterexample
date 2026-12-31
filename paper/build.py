@@ -9,11 +9,20 @@ M = D.parent/'manuscript'
 T = D/'tmp'
 T.mkdir(exist_ok=True)
 ORDER = ['1', '2', '3', '4', 'references']
-abstract = (M/'abstract.md').read_text('utf-8').strip()
+
+
+def read(k):
+    # GitHub notation for formulas (```math blocks, $`...`$) back to $$...$$ and $...$
+    s = (M/f'{k}.md').read_text('utf-8').strip()
+    s = re.sub(r'^```math\n(.*?)\n```$', lambda m: '$$\n'+m.group(1)+'\n$$', s, flags=re.M | re.S)
+    return re.sub(r'\$`(.+?)`\$', lambda m: '$'+m.group(1)+'$', s, flags=re.S)
+
+
+abstract = read('abstract')
 yaml = ('---\ntitle: |\n  '+TITLE+'\nauthor: |\n  Shuo Zhang^[Independent researcher. ORCID [0009-0001-3612-7703](https://orcid.org/0009-0001-3612-7703).'
         ' AI-assisted work; see the repository README for contributions.]\ndate: "'+DATE+'"\nabstract: |\n  '
         + abstract.replace('\n', '\n  ')+'\n---\n\n')
-body = '\n\n'.join((M/f'{k}.md').read_text('utf-8').strip() for k in ORDER)
+body = '\n\n'.join(read(k) for k in ORDER)
 body = re.sub(r'^# References$', '# References {-}', body, flags=re.M)
 # keep formulas that start with an environment inside display math
 body = re.sub(r'\$\$\n(\\begin)', r'$$\n{}\1', body)

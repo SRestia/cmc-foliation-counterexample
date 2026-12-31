@@ -6,7 +6,7 @@
 
 Take vacuum initial data of constant mean curvature on a compact three-manifold. Rendall ([1996](https://arxiv.org/abs/gr-qc/9606049), Conjecture 1) and Andersson ([gr-qc/9911032](https://arxiv.org/abs/gr-qc/9911032), Conjecture 3) conjectured that the maximal development contains a foliation by compact hypersurfaces of constant mean curvature (CMC), and that the mean curvature of the leaves takes all real values if the manifold admits a metric of positive scalar curvature. The paper gives a smooth counterexample.
 
-**Theorem.** On $\mathbb{RP}^3\#\mathbb{RP}^3$, which admits metrics of positive scalar curvature, there are $C^\infty$ vacuum data with vanishing mean curvature and a number $H_{\ast}<\infty$ such that the maximal globally hyperbolic development contains no compact spacelike hypersurface whose mean curvature is everywhere at most $-H_{\ast}$. In particular the mean curvatures of compact CMC hypersurfaces are bounded on the contracting side.
+**Theorem.** On $`\mathbb{RP}^3\#\mathbb{RP}^3`$, which admits metrics of positive scalar curvature, there are $C^\infty$ vacuum data with vanishing mean curvature and a number $H_{\ast}<\infty$ such that the maximal globally hyperbolic development contains no compact spacelike hypersurface whose mean curvature is everywhere at most $-H_{\ast}$. In particular the mean curvatures of compact CMC hypersurfaces are bounded on the contracting side.
 
 **Corollary.** No foliation by compact CMC hypersurfaces covers this spacetime. This contradicts the part of Rendall's Conjecture 2 that concerns positive Yamabe type.
 
