@@ -15,8 +15,9 @@ def read(k):
     # GitHub notation for formulas (```math blocks, $`...`$) back to $$...$$ and $...$
     s = (M/f'{k}.md').read_text('utf-8').strip()
     s = re.sub(r'^```math\n(.*?)\n```$', lambda m: '$$\n'+m.group(1)+'\n$$', s, flags=re.M | re.S)
-    s = re.sub(r'\\mathop\{\\mathrm\{([^}]*)\}\}\\nolimits', lambda m: '\\operatorname{'+m.group(1)+'}', s)
+    s = re.sub(r'\\mathop\{\\mathrm\{([^}]*)\}\}\\nolimits(?: (?=[A-Za-z]))?', lambda m: '\\operatorname{'+m.group(1)+'}', s)
     s = re.sub(r'\\qquad\\text\{\((\d+\.\d+)\)\}', lambda m: '\\tag{'+m.group(1)+'}', s)
+    s = s.replace('\\lt ', '<')
     return re.sub(r'\$`(.+?)`\$', lambda m: '$'+m.group(1)+'$', s, flags=re.S)
 
 
